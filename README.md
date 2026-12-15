@@ -2,7 +2,7 @@
 
 ## Tunnelers Online 1.2.1
 
-Podzemní aréna pro 2 až 8 hráčů včetně botů. Battle Royale se hraje na jediné kolo bez návratu. Po 30 sekundách se začne bezpečný kruh zmenšovat a za dalších 150 sekund se uzavře. Mimo kruh ubývá štít a základny s centrem mimo kruh nedobíjejí. Klasika na tři výhry a Deathmatch zůstávají bez zóny. Týmy jsou pro čtyři hráče, místní duel pro dva.
+Podzemní aréna pro 2 až 8 hráčů včetně botů. Battle Royale se hraje na jediné kolo bez návratu. Na mapě 2000 × 1125 máš 20 sekund na přípravu. Kruh se pak stahuje 90 sekund. Kanón má neomezené střelivo. Energie, miny ani opravy zde nejsou. V bednách najdeš až tři štíty, každý pohltí jeden zásah. Klasika na tři výhry a Deathmatch zůstávají bez zóny. Týmy jsou pro čtyři hráče, místní duel pro dva.
 
 ## Telefon
 
