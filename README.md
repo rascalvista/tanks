@@ -2,7 +2,9 @@
 
 ## Tunnelers Online 1.2.1
 
-Podzemní aréna pro 2 až 8 hráčů včetně botů. Battle Royale se hraje na jediné kolo bez návratu. Na mapě 2000 × 1125 máš 20 sekund na přípravu. Kruh se pak stahuje 90 sekund. Kanón má neomezené střelivo. Energie, miny ani opravy zde nejsou. V bednách najdeš až tři štíty, každý pohltí jeden zásah. Klasika na tři výhry a Deathmatch zůstávají bez zóny. Týmy jsou pro čtyři hráče, místní duel pro dva.
+Klasika a Deathmatch podporují 2 až 8 hráčů. Samostatná nabídka Battle Royale umožňuje 2 až 16 hráčů, od 9 hráčů jde o experimentální režim. Vyber velikost mapy, délku stahování a počet členů týmu. Týmy se tvoří podle pořadí v místnosti. Volné pozice může hostitel doplnit boty.
+
+Každý tank má vlastní základnu. Po 20 sekundách se začne zóna stahovat, skončí na průměru 360 jednotek. Mimo kruh ubývá pancíř. Tři čtvrtiny počátečních beden skrývají štít a čtvrtina minu. Zóna se přehrává i na mapě po zápase.
 
 ## Telefon
 
